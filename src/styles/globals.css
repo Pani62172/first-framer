@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  background: black;
+  overscroll-behavior: none;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(138, 43, 226, 0.15),
+    transparent 60%
+  );
+  animation: breathe 6s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 0.6; }
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 0.25 }
+  50% { opacity: 0.45 }
+}
+
+.animate-breathe {
+  animation: breathe 6s ease-in-out infinite;
+}
